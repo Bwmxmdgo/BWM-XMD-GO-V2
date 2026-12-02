@@ -5,7 +5,7 @@
   "main": "index.js",
   "type": "commonjs",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
+    "test": "node --test tests/*.test.js",
     "s": "node index.js",
     "start": "node index.js",
     "bot": "pm2 start index.js --attach --max-memory-restart 490M",
@@ -13,7 +13,7 @@
     "heroku-prebuild": "rm -rf node_modules"
   },
   "engines": {
-    "node": "20.x",
+    "node": ">=22.12.0",
     "npm": "10.x"
   },
   "overrides": {
@@ -33,15 +33,16 @@
   "dependencies": {
     "@ffmpeg-installer/ffmpeg": "latest",
     "@hapi/boom": "latest",
-    "@whiskeysockets/baileys": "npm:bwmxmdbaileys@1.0.1",
+    "@whiskeysockets/baileys": "npm:bwmxmdbaileys",
     "adm-zip": "latest",
     "axios": "^1.2.5",
     "body-parser": "latest",
     "buffer": "^6.0.3",
     "chalk": "^4.1.2",
     "cheerio": "latest",
+    "compile-run": "^2.3.4",
     "dotenv": "^16.3.1",
-    "express": "^4.19.2",
+    "express": "^4.22.3",
     "ffmpeg-static": "latest",
     "file-type": "17.1.6",
     "fluent-ffmpeg": "latest",
@@ -53,11 +54,14 @@
     "node-fetch": "^3.3.2",
     "os": "latest",
     "path": "latest",
+    "pdfkit": "^0.15.0",
     "performance-now": "^2.1.0",
     "pg": "^8.17.2",
     "pg-hstore": "^2.3.4",
     "pino": "^7.0.5",
     "pm2": "latest",
+    "qrcode-reader": "^1.0.4",
+    "qrcode-terminal": "^0.12.0",
     "sequelize": "latest",
     "sharp": "^0.32.6",
     "sqlite3": "^5.1.7",
