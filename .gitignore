@@ -1,0 +1,18 @@
+# Secrets and per-deployment WhatsApp credentials
+config.env
+.env
+.env.*
+!*.env.example
+session/
+
+# Local runtime databases and logs
+*.db
+*.sqlite
+*.sqlite3
+*.log
+adams/logs/
+
+# Dependencies and generated artifacts
+node_modules/
+coverage/
+.DS_Store
